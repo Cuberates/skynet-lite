@@ -1,0 +1,6 @@
+[submodule "deps/grSim"]
+	path = deps/grSim
+	url = git@github.com:Cuberates/grSim.git
+[submodule "deps/ssl-vision"]
+	path = deps/ssl-vision
+	url = https://github.com/RoboCup-SSL/ssl-vision
