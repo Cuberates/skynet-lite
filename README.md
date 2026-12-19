@@ -3,6 +3,9 @@
 
 TODO: 
 [ ] Build GrSim on ARM64 Mac OS
+
 [ ] Buils GrSim client to communicate
+
 [ ] Hooking Skynet-V2 to the client, via Protobuf
+
 [ ] Build some sort of analytics engine
