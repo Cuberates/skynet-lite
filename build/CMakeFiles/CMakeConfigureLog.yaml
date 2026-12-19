@@ -5,7 +5,7 @@ events:
     kind: "find-v1"
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     mode: "program"
     variable: "CMAKE_UNAME"
     description: "Path to a program."
@@ -63,14 +63,14 @@ events:
     kind: "message-v1"
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineSystem.cmake:220 (message)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     message: |
       The system is: Darwin - 25.3.0 - arm64
   -
     kind: "find-v1"
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     mode: "program"
     variable: "CMAKE_MAKE_PROGRAM"
     description: "Path to a program."
@@ -147,7 +147,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompiler.cmake:73 (find_program)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     mode: "program"
     variable: "CMAKE_CXX_COMPILER"
     description: "CXX compiler"
@@ -216,7 +216,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     mode: "file"
     variable: "src_in"
     description: "Path to a file."
@@ -258,7 +258,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     message: |
       Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
       Compiler: /usr/bin/c++ 
@@ -279,7 +279,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:323 (message)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     message: |
       Detecting CXX compiler apple sysroot: "/usr/bin/c++" "-E" "apple-sdk.cpp"
         # 1 "apple-sdk.cpp"
@@ -320,7 +320,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     mode: "program"
     variable: "CMAKE_AR"
     description: "Path to a program."
@@ -376,7 +376,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     mode: "program"
     variable: "CMAKE_RANLIB"
     description: "Path to a program."
@@ -432,7 +432,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     mode: "program"
     variable: "CMAKE_STRIP"
     description: "Path to a program."
@@ -488,7 +488,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     mode: "program"
     variable: "CMAKE_LINKER"
     description: "Path to a program."
@@ -544,7 +544,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     mode: "program"
     variable: "CMAKE_NM"
     description: "Path to a program."
@@ -600,7 +600,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     mode: "program"
     variable: "CMAKE_OBJDUMP"
     description: "Path to a program."
@@ -656,7 +656,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     mode: "program"
     variable: "CMAKE_OBJCOPY"
     description: "Path to a program."
@@ -729,7 +729,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     mode: "program"
     variable: "CMAKE_READELF"
     description: "Path to a program."
@@ -802,7 +802,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     mode: "program"
     variable: "CMAKE_DLLTOOL"
     description: "Path to a program."
@@ -875,7 +875,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     mode: "program"
     variable: "CMAKE_ADDR2LINE"
     description: "Path to a program."
@@ -948,7 +948,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     mode: "program"
     variable: "CMAKE_TAPI"
     description: "Path to a program."
@@ -1021,7 +1021,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/Platform/Darwin.cmake:66 (find_program)"
       - "/opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInformation.cmake:32 (include)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     mode: "program"
     variable: "CMAKE_INSTALL_NAME_TOOL"
     description: "Path to a program."
@@ -1081,12 +1081,12 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
       - "/opt/homebrew/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-qQpg15"
-      binary: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-qQpg15"
+      source: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-Pk0uM6"
+      binary: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-Pk0uM6"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
@@ -1099,19 +1099,19 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: '/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-qQpg15'
+        Change Dir: '/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-Pk0uM6'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_a09e4/fast
-        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_a09e4.dir/build.make CMakeFiles/cmTC_a09e4.dir/build
-        Building CXX object CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/c++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_9fe33/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_9fe33.dir/build.make CMakeFiles/cmTC_9fe33.dir/build
+        Building CXX object CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         Apple clang version 21.0.0 (clang-2100.1.1.101)
         Target: arm64-apple-darwin25.3.0
         Thread model: posix
         InstalledDir: /Library/Developer/CommandLineTools/usr/bin
         clang++: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
         ignoring nonexistent directory "/Library/Developer/CommandLineTools/usr/bin/../include/c++/v1"
-         "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-qQpg15 -target-linker-version 1267 -v -fcoverage-compilation-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-qQpg15 -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/21/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+         "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-Pk0uM6 -target-linker-version 1267 -v -fcoverage-compilation-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-Pk0uM6 -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/21/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         clang -cc1 version 21.0.0 (clang-2100.1.1.101) default target arm64-apple-darwin25.3.0
         ignoring nonexistent directory "/usr/local/include"
         ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"
@@ -1125,13 +1125,13 @@ events:
          /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
          /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)
         End of search list.
-        Linking CXX executable cmTC_a09e4
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a09e4.dir/link.txt --verbose=1
+        Linking CXX executable cmTC_9fe33
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9fe33.dir/link.txt --verbose=1
         Apple clang version 21.0.0 (clang-2100.1.1.101)
         Target: arm64-apple-darwin25.3.0
         Thread model: posix
         InstalledDir: /Library/Developer/CommandLineTools/usr/bin
-         "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_a09e4 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a
+         "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_9fe33 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a
         @(#)PROGRAM:ld PROJECT:ld-1267
         BUILD 16:38:58 Jun  8 2026
         configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
@@ -1143,7 +1143,7 @@ events:
         	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/swift
         Framework search paths:
         	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks
-        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_a09e4
+        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_9fe33
         
       exitCode: 0
   -
@@ -1151,7 +1151,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:160 (message)"
       - "/opt/homebrew/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     message: |
       Effective list of requested architectures (possibly empty)  : ""
       Effective list of architectures found in the ABI info binary: "arm64"
@@ -1160,7 +1160,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
       - "/opt/homebrew/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     message: |
       Parsed CXX implicit include dir info: rv=done
         found start of include info
@@ -1182,24 +1182,24 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
       - "/opt/homebrew/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     message: |
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-qQpg15']
+        ignore line: [Change Dir: '/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-Pk0uM6']
         ignore line: []
-        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_a09e4/fast]
-        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_a09e4.dir/build.make CMakeFiles/cmTC_a09e4.dir/build]
-        ignore line: [Building CXX object CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/c++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_9fe33/fast]
+        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_9fe33.dir/build.make CMakeFiles/cmTC_9fe33.dir/build]
+        ignore line: [Building CXX object CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Apple clang version 21.0.0 (clang-2100.1.1.101)]
         ignore line: [Target: arm64-apple-darwin25.3.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Library/Developer/CommandLineTools/usr/bin]
         ignore line: [clang++: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
         ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/usr/bin/../include/c++/v1"]
-        ignore line: [ "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-qQpg15 -target-linker-version 1267 -v -fcoverage-compilation-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-qQpg15 -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/21/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [ "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-Pk0uM6 -target-linker-version 1267 -v -fcoverage-compilation-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-Pk0uM6 -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/21/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [clang -cc1 version 21.0.0 (clang-2100.1.1.101) default target arm64-apple-darwin25.3.0]
         ignore line: [ignoring nonexistent directory "/usr/local/include"]
         ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"]
@@ -1213,14 +1213,14 @@ events:
         ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
         ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)]
         ignore line: [End of search list.]
-        ignore line: [Linking CXX executable cmTC_a09e4]
-        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a09e4.dir/link.txt --verbose=1]
+        ignore line: [Linking CXX executable cmTC_9fe33]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9fe33.dir/link.txt --verbose=1]
         ignore line: [Apple clang version 21.0.0 (clang-2100.1.1.101)]
         ignore line: [Target: arm64-apple-darwin25.3.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Library/Developer/CommandLineTools/usr/bin]
-        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_a09e4 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a] ==> linker [/Library/Developer/CommandLineTools/usr/bin/ld]
-        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_a09e4 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
+        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_9fe33 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a] ==> linker [/Library/Developer/CommandLineTools/usr/bin/ld]
+        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_9fe33 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
           arg [/Library/Developer/CommandLineTools/usr/bin/ld] ==> ignore
           arg [-demangle] ==> ignore
           arg [-lto_library] ==> ignore, skip following value
@@ -1237,12 +1237,12 @@ events:
           arg [-mllvm] ==> ignore
           arg [-enable-linkonceodr-outlining] ==> ignore
           arg [-o] ==> ignore, skip following value
-          arg [cmTC_a09e4] ==> skip value of -o
+          arg [cmTC_9fe33] ==> skip value of -o
           arg [-L/usr/local/lib] ==> dir [/usr/local/lib]
           arg [-search_paths_first] ==> ignore
           arg [-headerpad_max_install_names] ==> ignore
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_a09e4.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_9fe33.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lc++] ==> lib [c++]
           arg [-lSystem] ==> lib [System]
           arg [/Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a] ==> lib [/Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
@@ -1267,7 +1267,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
       - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
       - "/opt/homebrew/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:3 (project)"
+      - "CMakeLists.txt:7 (project)"
     message: |
       Running the CXX compiler's linker: "/Library/Developer/CommandLineTools/usr/bin/ld" "-v"
       @(#)PROGRAM:ld PROJECT:ld-1267
@@ -1279,714 +1279,8 @@ events:
   -
     kind: "find_package-v1"
     backtrace:
-      - "CMakeLists.txt:9 (find_package)"
-    name: "Qt5"
-    components:
-      -
-        name: "Core"
-        required: true
-        found: false
-      -
-        name: "Network"
-        required: true
-        found: false
-    configs:
-      -
-        filename: "Qt5.cps"
-        kind: "cps"
-      -
-        filename: "qt5.cps"
-        kind: "cps"
-      -
-        filename: "Qt5Config.cmake"
-        kind: "cmake"
-      -
-        filename: "qt5-config.cmake"
-        kind: "cmake"
-    version_request:
-      exact: false
-    settings:
-      required: "required_explicit"
-      quiet: false
-      global: false
-      policy_scope: true
-      bypass_provider: false
-      names:
-        - "Qt5"
-      path_suffixes:
-        - ""
-      paths:
-        CMAKE_FIND_USE_CMAKE_PATH: true
-        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-        CMAKE_FIND_USE_INSTALL_PREFIX: true
-        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
-        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
-        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
-        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
-    candidates:
-      -
-        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/usr/local/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/usr/local/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Cryptexes/App/usr/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/System/Cryptexes/App/usr/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/System/Cryptexes/App/usr/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Cryptexes/App/usr/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Cryptexes/App/usr/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Cryptexes/App/usr/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Cryptexes/App/usr/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Cryptexes/App/usr/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/usr/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/usr/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/iTerm.app/Contents/Resources/utilities/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/iTerm.app/Contents/Resources/utilities/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/iTerm.app/Contents/Resources/utilities/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/iTerm.app/Contents/Resources/utilities/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/iTerm.app/Contents/Resources/utilities/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/iTerm.app/Contents/Resources/utilities/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/iTerm.app/Contents/Resources/utilities/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/iTerm.app/Contents/Resources/utilities/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/.docker/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/.docker/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/.docker/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/.docker/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/.docker/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/.docker/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/.docker/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/.docker/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/opt/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/opt/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/Library/Frameworks/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/Library/Frameworks/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/Library/Frameworks/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/Library/Frameworks/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/Library/Frameworks/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/Library/Frameworks/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/Library/Frameworks/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Developer/CommandLineTools/Library/Frameworks/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Frameworks/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Library/Frameworks/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Library/Frameworks/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Frameworks/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Frameworks/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Frameworks/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Frameworks/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Frameworks/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Library/Frameworks/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/System/Library/Frameworks/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/System/Library/Frameworks/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Library/Frameworks/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Library/Frameworks/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Library/Frameworks/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Library/Frameworks/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Library/Frameworks/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Applications/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Applications/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Applications/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Applications/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Applications/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Applications/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Applications/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/cuberates/Applications/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Qt5Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/qt5-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/lib64/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/lib64/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/lib/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/lib/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/share/cps/Qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/share/cps/qt5.cps"
-        mode: "cps"
-        reason: "no_exist"
-    found: null
-    search_context:
-      ENV{PATH}:
-        - "/usr/local/bin"
-        - "/System/Cryptexes/App/usr/bin"
-        - "/usr/bin"
-        - "/bin"
-        - "/usr/sbin"
-        - "/sbin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
-        - "/opt/pmk/env/global/bin"
-        - "/opt/homebrew/bin"
-        - "/Applications/iTerm.app/Contents/Resources/utilities"
-        - "/Users/cuberates/.docker/bin"
-        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
-        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
-        - "/Users/cuberates/.docker/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
-        - "/opt/homebrew"
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/opt/homebrew"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-        - "/sw"
-        - "/opt/local"
-      CMAKE_SYSTEM_FRAMEWORK_PATH:
-        - "~/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/Library/Frameworks"
-        - "/Library/Frameworks"
-        - "/Network/Library/Frameworks"
-        - "/System/Library/Frameworks"
-...
-
----
-events:
-  -
-    kind: "find_package-v1"
-    backtrace:
       - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5/Qt5Config.cmake:28 (find_package)"
-      - "CMakeLists.txt:12 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     name: "Qt5Core"
     configs:
       -
@@ -2087,8 +1381,650 @@ events:
         - "/opt/homebrew/bin"
         - "/Applications/iTerm.app/Contents/Resources/utilities"
         - "/Users/cuberates/.docker/bin"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64"
+        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
+        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/cuberates/.docker/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Gui/Qt5GuiConfigExtras.cmake:5 (find_path)"
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Gui/Qt5GuiConfig.cmake:227 (include)"
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Widgets/Qt5WidgetsConfig.cmake:93 (find_package)"
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5/Qt5Config.cmake:28 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
+    mode: "path"
+    variable: "_qt5gui_OPENGL_INCLUDE_DIR"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gl.h"
+    candidate_directories:
+      - "/opt/homebrew/opt/qt@5/include/"
+      - "/opt/homebrew/opt/qt@5/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/pmk/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Applications/iTerm.app/Contents/Resources/utilities/"
+      - "/Users/cuberates/.docker/bin/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
+      - "/opt/homebrew/include/"
+      - "/opt/homebrew/"
+      - "/usr/local/include/"
+      - "/usr/local/"
+      - "/usr/include/"
+      - "/usr/"
+      - "/include/"
+      - "/usr/X11R6/include/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/include/"
+      - "/usr/pkg/"
+      - "/opt/include/"
+      - "/opt/"
+      - "/sw/include/"
+      - "/sw/"
+      - "/opt/local/include/"
+      - "/opt/local/"
+      - "/usr/include/X11/"
+      - "/Users/cuberates/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/Library/Frameworks/"
+      - "/Library/Frameworks/"
+      - "/Network/Library/Frameworks/"
+      - "/System/Library/Frameworks/"
+      - "/System/Library/Frameworks/OpenGL.framework/Headers/"
+    found: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework/Headers/"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt@5"
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/iTerm.app/Contents/Resources/utilities"
+        - "/Users/cuberates/.docker/bin"
+        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
+        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/cuberates/.docker/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/usr/include/X11"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Gui/Qt5GuiConfigExtras.cmake:28 (find_path)"
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Gui/Qt5GuiConfigExtras.cmake:99 (_qt5gui_find_extra_libs)"
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Gui/Qt5GuiConfig.cmake:227 (include)"
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Widgets/Qt5WidgetsConfig.cmake:93 (find_package)"
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5/Qt5Config.cmake:28 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
+    mode: "path"
+    variable: "_actual_dir"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "/System/Library/Frameworks/OpenGL.framework/Headers"
+    candidate_directories:
+      - "/opt/homebrew/opt/qt@5/include/"
+      - "/opt/homebrew/opt/qt@5/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/pmk/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Applications/iTerm.app/Contents/Resources/utilities/"
+      - "/Users/cuberates/.docker/bin/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
+      - "/opt/homebrew/include/"
+      - "/opt/homebrew/"
+      - "/usr/local/include/"
+      - "/usr/local/"
+      - "/usr/include/"
+      - "/usr/"
+      - "/include/"
+      - "/usr/X11R6/include/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/include/"
+      - "/usr/pkg/"
+      - "/opt/include/"
+      - "/opt/"
+      - "/sw/include/"
+      - "/sw/"
+      - "/opt/local/include/"
+      - "/opt/local/"
+      - "/usr/include/X11/"
+      - "/Users/cuberates/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/Library/Frameworks/"
+      - "/Library/Frameworks/"
+      - "/Network/Library/Frameworks/"
+      - "/System/Library/Frameworks/"
+    searched_directories:
+      - "/opt/homebrew/opt/qt@5/include//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/opt/homebrew/opt/qt@5//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/usr/local/bin//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/System/Cryptexes/App/usr/bin//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/usr/bin//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/bin//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/usr/sbin//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/sbin//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/opt/pmk/env/global/bin//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/opt/homebrew/bin//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/Applications/iTerm.app/Contents/Resources/utilities//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/Users/cuberates/.docker/bin//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/opt/homebrew/include//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/opt/homebrew//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/usr/local/include//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/usr/local//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/usr/include//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/usr//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/include//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/usr/X11R6/include//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/usr/X11R6//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/usr/pkg/include//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/usr/pkg//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/opt/include//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/opt//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/sw/include//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/sw//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/opt/local/include//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/opt/local//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/usr/include/X11//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/Users/cuberates/Library/Frameworks//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/Library/Developer/CommandLineTools/Library/Frameworks//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/Library/Frameworks//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/Network/Library/Frameworks//System/Library/Frameworks/OpenGL.framework/Headers"
+      - "/System/Library/Frameworks//System/Library/Frameworks/OpenGL.framework/Headers"
+    found: false
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt@5"
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/iTerm.app/Contents/Resources/utilities"
+        - "/Users/cuberates/.docker/bin"
+        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
+        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/cuberates/.docker/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/usr/include/X11"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Gui/Qt5GuiConfigExtras.cmake:50 (find_library)"
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Gui/Qt5GuiConfigExtras.cmake:99 (_qt5gui_find_extra_libs)"
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Gui/Qt5GuiConfig.cmake:227 (include)"
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Widgets/Qt5WidgetsConfig.cmake:93 (find_package)"
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5/Qt5Config.cmake:28 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
+    mode: "library"
+    variable: "Qt5Gui_OpenGL_LIBRARY"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "OpenGL"
+    candidate_directories:
+      - "/opt/homebrew/opt/qt@5/lib/"
+      - "/opt/homebrew/opt/qt@5/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Applications/iTerm.app/Contents/Resources/utilities/"
+      - "/Users/cuberates/.docker/bin/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
+      - "/opt/homebrew/lib/"
+      - "/opt/homebrew/"
+      - "/usr/local/"
+      - "/usr/lib/"
+      - "/usr/"
+      - "/opt/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/Library/Frameworks/"
+      - "/Library/Frameworks/"
+      - "/System/Library/Frameworks/"
+    found: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt@5"
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/iTerm.app/Contents/Resources/utilities"
+        - "/Users/cuberates/.docker/bin"
+        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
+        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/cuberates/.docker/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Gui/Qt5GuiConfigExtras.cmake:82 (find_library)"
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Gui/Qt5GuiConfigExtras.cmake:99 (_qt5gui_find_extra_libs)"
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Gui/Qt5GuiConfig.cmake:227 (include)"
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Widgets/Qt5WidgetsConfig.cmake:93 (find_package)"
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5/Qt5Config.cmake:28 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
+    mode: "library"
+    variable: "Qt5Gui_OpenGL_LIBRARY_DEBUG"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "OpenGLd"
+    candidate_directories:
+      - "/opt/homebrew/opt/qt@5/lib/"
+      - "/opt/homebrew/opt/qt@5/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Applications/iTerm.app/Contents/Resources/utilities/"
+      - "/Users/cuberates/.docker/bin/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
+      - "/opt/homebrew/lib/"
+      - "/opt/homebrew/"
+      - "/usr/local/"
+      - "/usr/lib/"
+      - "/usr/"
+      - "/opt/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/Library/Frameworks/"
+      - "/Library/Frameworks/"
+      - "/System/Library/Frameworks/"
+      - "/Users/cuberates/Desktop/Projects/skynet-lite/"
+    searched_directories:
+      - "/opt/homebrew/opt/qt@5/lib/"
+      - "/opt/homebrew/opt/qt@5/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Applications/iTerm.app/Contents/Resources/utilities/"
+      - "/Users/cuberates/.docker/bin/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
+      - "/opt/homebrew/lib/"
+      - "/opt/homebrew/"
+      - "/usr/local/"
+      - "/usr/lib/"
+      - "/usr/"
+      - "/opt/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/Library/Frameworks/"
+      - "/Library/Frameworks/"
+      - "/System/Library/Frameworks/"
+      - "/Users/cuberates/Desktop/Projects/skynet-lite/"
+    found: false
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt@5"
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/iTerm.app/Contents/Resources/utilities"
+        - "/Users/cuberates/.docker/bin"
+        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
+        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/cuberates/.docker/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Widgets/Qt5WidgetsConfig.cmake:93 (find_package)"
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5/Qt5Config.cmake:28 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
+    name: "Qt5Gui"
+    configs:
+      -
+        filename: "Qt5Gui.cps"
+        kind: "cps"
+      -
+        filename: "qt5gui.cps"
+        kind: "cps"
+      -
+        filename: "Qt5GuiConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "qt5gui-config.cmake"
+        kind: "cmake"
+    version_request:
+      version: "5.15.19"
+      version_complete: "5.15.19"
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt5Gui"
+      search_paths:
+        - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Widgets/.."
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: false
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/Qt5GuiConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/qt5gui-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/lib64/cps/Qt5Gui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/lib64/cps/qt5gui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/lib/cps/Qt5Gui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/lib/cps/qt5gui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/share/cps/Qt5Gui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/share/cps/qt5gui.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5GuiConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/qt5gui-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Gui/Qt5GuiConfig.cmake"
+      mode: "config"
+      version: "5.15.19"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt@5"
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/iTerm.app/Contents/Resources/utilities"
+        - "/Users/cuberates/.docker/bin"
+        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
+        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/cuberates/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -2117,7 +2053,140 @@ events:
     kind: "find_package-v1"
     backtrace:
       - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5/Qt5Config.cmake:28 (find_package)"
-      - "CMakeLists.txt:12 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
+    name: "Qt5Widgets"
+    configs:
+      -
+        filename: "Qt5Widgets.cps"
+        kind: "cps"
+      -
+        filename: "qt5widgets.cps"
+        kind: "cps"
+      -
+        filename: "Qt5WidgetsConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "qt5widgets-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt5Widgets"
+      search_paths:
+        - "/opt/homebrew/opt/qt@5/lib/cmake"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: false
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/Qt5WidgetsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/qt5widgets-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/lib64/cps/Qt5Widgets.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/lib64/cps/qt5widgets.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/lib/cps/Qt5Widgets.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/lib/cps/qt5widgets.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/share/cps/Qt5Widgets.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/share/cps/qt5widgets.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5WidgetsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/qt5widgets-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Widgets/Qt5WidgetsConfig.cmake"
+      mode: "config"
+      version: "5.15.19"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt@5"
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/iTerm.app/Contents/Resources/utilities"
+        - "/Users/cuberates/.docker/bin"
+        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
+        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/cuberates/.docker/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/opt/homebrew/opt/qt@5/lib/cmake/Qt5/Qt5Config.cmake:28 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     name: "Qt5Network"
     configs:
       -
@@ -2226,8 +2295,917 @@ events:
         - "/opt/homebrew/bin"
         - "/Applications/iTerm.app/Contents/Resources/utilities"
         - "/Users/cuberates/.docker/bin"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64"
+        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
+        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/cuberates/.docker/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "CMakeLists.txt:17 (find_package)"
+    name: "Qt5"
+    components:
+      -
+        name: "Core"
+        required: true
+        found: false
+      -
+        name: "Widgets"
+        required: true
+        found: false
+      -
+        name: "Gui"
+        required: true
+        found: false
+      -
+        name: "Network"
+        required: true
+        found: false
+    configs:
+      -
+        filename: "Qt5.cps"
+        kind: "cps"
+      -
+        filename: "qt5.cps"
+        kind: "cps"
+      -
+        filename: "Qt5Config.cmake"
+        kind: "cmake"
+      -
+        filename: "qt5-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt5"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/lib64/cps/Qt5.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/lib64/cps/qt5.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/lib/cps/Qt5.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/lib/cps/qt5.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/share/cps/Qt5.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/pkgRedirects/share/cps/qt5.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib64/cps/Qt5.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib64/cps/qt5.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cps/Qt5.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cps/qt5.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/share/cps/Qt5.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/share/cps/qt5.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DRender/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DRender/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DQuickScene2D/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DQuickScene2D/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DQuickRender/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DQuickRender/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DQuickInput/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DQuickInput/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DQuickExtras/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DQuickExtras/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DQuickAnimation/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DQuickAnimation/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DQuick/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DQuick/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DLogic/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DLogic/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DInput/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DInput/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DExtras/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DExtras/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DCore/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DCore/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DAnimation/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt53DAnimation/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5XmlPatterns/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5XmlPatterns/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Xml/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Xml/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Widgets/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Widgets/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5WebView/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5WebView/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5WebSockets/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5WebSockets/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5WebChannel/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5WebChannel/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5VirtualKeyboard/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5VirtualKeyboard/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5UiTools/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5UiTools/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5UiPlugin/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5UiPlugin/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5ThemeSupport/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5ThemeSupport/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5TextToSpeech/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5TextToSpeech/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Test/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Test/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Svg/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Svg/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Sql/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Sql/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5ServiceSupport/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5ServiceSupport/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5SerialPort/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5SerialPort/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5SerialBus/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5SerialBus/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Sensors/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Sensors/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Scxml/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Scxml/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5ScriptTools/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5ScriptTools/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Script/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Script/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5RepParser/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5RepParser/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5RemoteObjects/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5RemoteObjects/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QuickWidgets/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QuickWidgets/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QuickTest/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QuickTest/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QuickTemplates2/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QuickTemplates2/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QuickShapes/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QuickShapes/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QuickParticles/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QuickParticles/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QuickControls2/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QuickControls2/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QuickCompiler/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QuickCompiler/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Quick3DUtils/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Quick3DUtils/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Quick3DRuntimeRender/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Quick3DRuntimeRender/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Quick3DRender/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Quick3DRender/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Quick3DAssetImport/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Quick3DAssetImport/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Quick3D/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Quick3D/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Quick/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Quick/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QmlWorkerScript/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QmlWorkerScript/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QmlModels/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QmlModels/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QmlImportScanner/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QmlImportScanner/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QmlDevTools/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QmlDevTools/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QmlDebug/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5QmlDebug/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Qml/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Qml/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Purchasing/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Purchasing/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5PrintSupport/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5PrintSupport/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5PositioningQuick/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5PositioningQuick/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Positioning/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Positioning/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5PlatformCompositorSupport/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5PlatformCompositorSupport/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5PacketProtocol/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5PacketProtocol/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5OpenGLExtensions/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5OpenGLExtensions/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5OpenGL/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5OpenGL/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Nfc/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Nfc/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5NetworkAuth/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5NetworkAuth/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Network/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Network/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5MultimediaWidgets/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5MultimediaWidgets/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5MultimediaQuick/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5MultimediaQuick/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Multimedia/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Multimedia/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5MacExtras/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5MacExtras/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Location/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Location/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5LinguistTools/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5LinguistTools/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Help/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Help/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Gui/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Gui/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5GraphicsSupport/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5GraphicsSupport/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Gamepad/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Gamepad/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5FontDatabaseSupport/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5FontDatabaseSupport/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5FbSupport/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5FbSupport/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5EventDispatcherSupport/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5EventDispatcherSupport/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5EdidSupport/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5EdidSupport/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5DeviceDiscoverySupport/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5DeviceDiscoverySupport/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5DesignerComponents/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5DesignerComponents/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Designer/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Designer/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5DataVisualization/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5DataVisualization/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5DBus/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5DBus/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Core/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Core/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Concurrent/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Concurrent/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5ClipboardSupport/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5ClipboardSupport/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Charts/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Charts/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Bodymovin/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Bodymovin/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Bluetooth/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5Bluetooth/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5AttributionsScannerTools/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5AttributionsScannerTools/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5AccessibilitySupport/Qt5Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5AccessibilitySupport/qt5-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/opt/homebrew/opt/qt@5/lib/cmake/Qt5/Qt5Config.cmake"
+      mode: "config"
+      version: "5.15.19"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt@5"
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/iTerm.app/Contents/Resources/utilities"
+        - "/Users/cuberates/.docker/bin"
+        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
+        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/cuberates/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -2260,10 +3238,10 @@ events:
       - "/opt/homebrew/share/cmake/Modules/FindThreads.cmake:162 (check_cxx_source_compiles)"
       - "/opt/homebrew/share/cmake/Modules/FindThreads.cmake:226 (_threads_check_libc)"
       - "/opt/homebrew/share/cmake/Modules/FindProtobuf.cmake:930 (find_package)"
-      - "CMakeLists.txt:15 (find_package)"
+      - "CMakeLists.txt:21 (find_package)"
     directories:
-      source: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-exZSK3"
-      binary: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-exZSK3"
+      source: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-JuxFwS"
+      binary: "/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-JuxFwS"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
@@ -2275,15 +3253,15 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: '/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-exZSK3'
+        Change Dir: '/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-JuxFwS'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_ae418/fast
-        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_ae418.dir/build.make CMakeFiles/cmTC_ae418.dir/build
-        Building CXX object CMakeFiles/cmTC_ae418.dir/src.cxx.o
-        /usr/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -arch arm64 -MD -MT CMakeFiles/cmTC_ae418.dir/src.cxx.o -MF CMakeFiles/cmTC_ae418.dir/src.cxx.o.d -o CMakeFiles/cmTC_ae418.dir/src.cxx.o -c /Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-exZSK3/src.cxx
-        Linking CXX executable cmTC_ae418
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ae418.dir/link.txt --verbose=1
-        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_ae418.dir/src.cxx.o -o cmTC_ae418
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_d0f98/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_d0f98.dir/build.make CMakeFiles/cmTC_d0f98.dir/build
+        Building CXX object CMakeFiles/cmTC_d0f98.dir/src.cxx.o
+        /usr/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -arch arm64 -MD -MT CMakeFiles/cmTC_d0f98.dir/src.cxx.o -MF CMakeFiles/cmTC_d0f98.dir/src.cxx.o.d -o CMakeFiles/cmTC_d0f98.dir/src.cxx.o -c /Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/CMakeScratch/TryCompile-JuxFwS/src.cxx
+        Linking CXX executable cmTC_d0f98
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d0f98.dir/link.txt --verbose=1
+        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_d0f98.dir/src.cxx.o -o cmTC_d0f98
         
       exitCode: 0
   -
@@ -2291,7 +3269,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/FindProtobuf.cmake:885 (find_library)"
       - "/opt/homebrew/share/cmake/Modules/FindProtobuf.cmake:934 (_protobuf_find_libraries)"
-      - "CMakeLists.txt:15 (find_package)"
+      - "CMakeLists.txt:21 (find_package)"
     mode: "library"
     variable: "Protobuf_LIBRARY_RELEASE"
     description: "Path to a library."
@@ -2317,8 +3295,9 @@ events:
       - "/opt/homebrew/bin/"
       - "/Applications/iTerm.app/Contents/Resources/utilities/"
       - "/Users/cuberates/.docker/bin/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -2343,8 +3322,9 @@ events:
       - "/opt/homebrew/bin/"
       - "/Applications/iTerm.app/Contents/Resources/utilities/"
       - "/Users/cuberates/.docker/bin/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
     found: "/opt/homebrew/lib/libprotobuf.dylib"
@@ -2365,8 +3345,10 @@ events:
         - "/opt/homebrew/bin"
         - "/Applications/iTerm.app/Contents/Resources/utilities"
         - "/Users/cuberates/.docker/bin"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64"
+        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
+        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/cuberates/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -2398,7 +3380,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/FindProtobuf.cmake:891 (find_library)"
       - "/opt/homebrew/share/cmake/Modules/FindProtobuf.cmake:934 (_protobuf_find_libraries)"
-      - "CMakeLists.txt:15 (find_package)"
+      - "CMakeLists.txt:21 (find_package)"
     mode: "library"
     variable: "Protobuf_LIBRARY_DEBUG"
     description: "Path to a library."
@@ -2425,8 +3407,9 @@ events:
       - "/opt/homebrew/bin/"
       - "/Applications/iTerm.app/Contents/Resources/utilities/"
       - "/Users/cuberates/.docker/bin/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -2462,10 +3445,12 @@ events:
       - "/Applications/iTerm.app/Contents/Resources/utilities/"
       - "/Users/cuberates/.docker/bin/"
       - "/Users/cuberates/.docker/bin/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
@@ -2489,8 +3474,10 @@ events:
         - "/opt/homebrew/bin"
         - "/Applications/iTerm.app/Contents/Resources/utilities"
         - "/Users/cuberates/.docker/bin"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64"
+        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
+        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/cuberates/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -2522,7 +3509,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/FindProtobuf.cmake:885 (find_library)"
       - "/opt/homebrew/share/cmake/Modules/FindProtobuf.cmake:937 (_protobuf_find_libraries)"
-      - "CMakeLists.txt:15 (find_package)"
+      - "CMakeLists.txt:21 (find_package)"
     mode: "library"
     variable: "Protobuf_LITE_LIBRARY_RELEASE"
     description: "Path to a library."
@@ -2548,8 +3535,9 @@ events:
       - "/opt/homebrew/bin/"
       - "/Applications/iTerm.app/Contents/Resources/utilities/"
       - "/Users/cuberates/.docker/bin/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -2574,8 +3562,9 @@ events:
       - "/opt/homebrew/bin/"
       - "/Applications/iTerm.app/Contents/Resources/utilities/"
       - "/Users/cuberates/.docker/bin/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
     found: "/opt/homebrew/lib/libprotobuf-lite.dylib"
@@ -2596,8 +3585,10 @@ events:
         - "/opt/homebrew/bin"
         - "/Applications/iTerm.app/Contents/Resources/utilities"
         - "/Users/cuberates/.docker/bin"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64"
+        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
+        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/cuberates/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -2629,7 +3620,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/FindProtobuf.cmake:891 (find_library)"
       - "/opt/homebrew/share/cmake/Modules/FindProtobuf.cmake:937 (_protobuf_find_libraries)"
-      - "CMakeLists.txt:15 (find_package)"
+      - "CMakeLists.txt:21 (find_package)"
     mode: "library"
     variable: "Protobuf_LITE_LIBRARY_DEBUG"
     description: "Path to a library."
@@ -2656,8 +3647,9 @@ events:
       - "/opt/homebrew/bin/"
       - "/Applications/iTerm.app/Contents/Resources/utilities/"
       - "/Users/cuberates/.docker/bin/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -2693,10 +3685,12 @@ events:
       - "/Applications/iTerm.app/Contents/Resources/utilities/"
       - "/Users/cuberates/.docker/bin/"
       - "/Users/cuberates/.docker/bin/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
@@ -2720,8 +3714,10 @@ events:
         - "/opt/homebrew/bin"
         - "/Applications/iTerm.app/Contents/Resources/utilities"
         - "/Users/cuberates/.docker/bin"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64"
+        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
+        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/cuberates/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -2753,7 +3749,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/FindProtobuf.cmake:885 (find_library)"
       - "/opt/homebrew/share/cmake/Modules/FindProtobuf.cmake:940 (_protobuf_find_libraries)"
-      - "CMakeLists.txt:15 (find_package)"
+      - "CMakeLists.txt:21 (find_package)"
     mode: "library"
     variable: "Protobuf_PROTOC_LIBRARY_RELEASE"
     description: "Path to a library."
@@ -2779,8 +3775,9 @@ events:
       - "/opt/homebrew/bin/"
       - "/Applications/iTerm.app/Contents/Resources/utilities/"
       - "/Users/cuberates/.docker/bin/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -2805,8 +3802,9 @@ events:
       - "/opt/homebrew/bin/"
       - "/Applications/iTerm.app/Contents/Resources/utilities/"
       - "/Users/cuberates/.docker/bin/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
     found: "/opt/homebrew/lib/libprotoc.dylib"
@@ -2827,8 +3825,10 @@ events:
         - "/opt/homebrew/bin"
         - "/Applications/iTerm.app/Contents/Resources/utilities"
         - "/Users/cuberates/.docker/bin"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64"
+        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
+        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/cuberates/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -2860,7 +3860,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/FindProtobuf.cmake:891 (find_library)"
       - "/opt/homebrew/share/cmake/Modules/FindProtobuf.cmake:940 (_protobuf_find_libraries)"
-      - "CMakeLists.txt:15 (find_package)"
+      - "CMakeLists.txt:21 (find_package)"
     mode: "library"
     variable: "Protobuf_PROTOC_LIBRARY_DEBUG"
     description: "Path to a library."
@@ -2887,8 +3887,9 @@ events:
       - "/opt/homebrew/bin/"
       - "/Applications/iTerm.app/Contents/Resources/utilities/"
       - "/Users/cuberates/.docker/bin/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -2924,10 +3925,12 @@ events:
       - "/Applications/iTerm.app/Contents/Resources/utilities/"
       - "/Users/cuberates/.docker/bin/"
       - "/Users/cuberates/.docker/bin/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
@@ -2951,8 +3954,10 @@ events:
         - "/opt/homebrew/bin"
         - "/Applications/iTerm.app/Contents/Resources/utilities"
         - "/Users/cuberates/.docker/bin"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64"
+        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
+        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/cuberates/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -2983,7 +3988,7 @@ events:
     kind: "find-v1"
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/FindProtobuf.cmake:948 (find_path)"
-      - "CMakeLists.txt:15 (find_package)"
+      - "CMakeLists.txt:21 (find_package)"
     mode: "path"
     variable: "Protobuf_INCLUDE_DIR"
     description: "Path to a file."
@@ -3013,8 +4018,9 @@ events:
       - "/opt/homebrew/bin/"
       - "/Applications/iTerm.app/Contents/Resources/utilities/"
       - "/Users/cuberates/.docker/bin/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/include/"
@@ -3060,8 +4066,9 @@ events:
       - "/opt/homebrew/bin/google.framework/Headers/protobuf/service.h"
       - "/Applications/iTerm.app/Contents/Resources/utilities/google.framework/Headers/protobuf/service.h"
       - "/Users/cuberates/.docker/bin/google.framework/Headers/protobuf/service.h"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/google.framework/Headers/protobuf/service.h"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/google.framework/Headers/protobuf/service.h"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/google.framework/Headers/protobuf/service.h"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/google.framework/Headers/protobuf/service.h"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/google.framework/Headers/protobuf/service.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/google.framework/Headers/protobuf/service.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/google.framework/Headers/protobuf/service.h"
       - "/opt/homebrew/include/google.framework/Headers/protobuf/service.h"
@@ -3106,8 +4113,9 @@ events:
       - "/opt/homebrew/bin/google/protobuf/service.h"
       - "/Applications/iTerm.app/Contents/Resources/utilities/google/protobuf/service.h"
       - "/Users/cuberates/.docker/bin/google/protobuf/service.h"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/google/protobuf/service.h"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/google/protobuf/service.h"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/google/protobuf/service.h"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/google/protobuf/service.h"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/google/protobuf/service.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/google/protobuf/service.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/google/protobuf/service.h"
     found: "/opt/homebrew/include/"
@@ -3128,8 +4136,10 @@ events:
         - "/opt/homebrew/bin"
         - "/Applications/iTerm.app/Contents/Resources/utilities"
         - "/Users/cuberates/.docker/bin"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64"
+        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
+        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/cuberates/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -3160,7 +4170,7 @@ events:
     kind: "find-v1"
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/FindProtobuf.cmake:955 (find_program)"
-      - "CMakeLists.txt:15 (find_package)"
+      - "CMakeLists.txt:21 (find_package)"
     mode: "program"
     variable: "Protobuf_PROTOC_EXECUTABLE"
     description: "The Google Protocol Buffers Compiler"
@@ -3191,8 +4201,9 @@ events:
       - "/opt/homebrew/bin/"
       - "/Applications/iTerm.app/Contents/Resources/utilities/"
       - "/Users/cuberates/.docker/bin/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64/"
+      - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts/"
+      - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
@@ -3258,8 +4269,10 @@ events:
         - "/opt/homebrew/bin"
         - "/Applications/iTerm.app/Contents/Resources/utilities"
         - "/Users/cuberates/.docker/bin"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/darwin-arm64"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/ripgrep/bin/darwin-arm64"
+        - "/Users/cuberates/.vscode/extensions/vscjava.vscode-java-debug-0.60.1/bundled/scripts/noConfigScripts"
+        - "/Users/cuberates/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/cuberates/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"

@@ -101,13 +101,33 @@ grSim_Robotstatus.pb.h: /opt/homebrew/bin/protoc
 grSim_Robotstatus.pb.cc: grSim_Robotstatus.pb.h
 	@$(CMAKE_COMMAND) -E touch_nocreate grSim_Robotstatus.pb.cc
 
+skynet-lite_autogen/timestamp: /opt/homebrew/opt/qt@5/bin/moc
+skynet-lite_autogen/timestamp: CMakeFiles/skynet-lite.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Automatic MOC for target skynet-lite"
+	/opt/homebrew/bin/cmake -E cmake_autogen /Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/skynet-lite_autogen.dir/AutogenInfo.json ""
+	/opt/homebrew/bin/cmake -E touch /Users/cuberates/Desktop/Projects/skynet-lite/build/skynet-lite_autogen/timestamp
+
 CMakeFiles/skynet-lite.dir/codegen:
 .PHONY : CMakeFiles/skynet-lite.dir/codegen
+
+CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.o: CMakeFiles/skynet-lite.dir/flags.make
+CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.o: skynet-lite_autogen/mocs_compilation.cpp
+CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.o: CMakeFiles/skynet-lite.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.o -MF CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.o -c /Users/cuberates/Desktop/Projects/skynet-lite/build/skynet-lite_autogen/mocs_compilation.cpp
+
+CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/cuberates/Desktop/Projects/skynet-lite/build/skynet-lite_autogen/mocs_compilation.cpp > CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.i
+
+CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/cuberates/Desktop/Projects/skynet-lite/build/skynet-lite_autogen/mocs_compilation.cpp -o CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.s
 
 CMakeFiles/skynet-lite.dir/src/modules/main.cpp.o: CMakeFiles/skynet-lite.dir/flags.make
 CMakeFiles/skynet-lite.dir/src/modules/main.cpp.o: /Users/cuberates/Desktop/Projects/skynet-lite/src/modules/main.cpp
 CMakeFiles/skynet-lite.dir/src/modules/main.cpp.o: CMakeFiles/skynet-lite.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/skynet-lite.dir/src/modules/main.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/skynet-lite.dir/src/modules/main.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/skynet-lite.dir/src/modules/main.cpp.o -MF CMakeFiles/skynet-lite.dir/src/modules/main.cpp.o.d -o CMakeFiles/skynet-lite.dir/src/modules/main.cpp.o -c /Users/cuberates/Desktop/Projects/skynet-lite/src/modules/main.cpp
 
 CMakeFiles/skynet-lite.dir/src/modules/main.cpp.i: cmake_force
@@ -118,10 +138,24 @@ CMakeFiles/skynet-lite.dir/src/modules/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/skynet-lite.dir/src/modules/main.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/cuberates/Desktop/Projects/skynet-lite/src/modules/main.cpp -o CMakeFiles/skynet-lite.dir/src/modules/main.cpp.s
 
+CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.o: CMakeFiles/skynet-lite.dir/flags.make
+CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.o: /Users/cuberates/Desktop/Projects/skynet-lite/src/modules/mainwindow.cpp
+CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.o: CMakeFiles/skynet-lite.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.o -MF CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.o.d -o CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.o -c /Users/cuberates/Desktop/Projects/skynet-lite/src/modules/mainwindow.cpp
+
+CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/cuberates/Desktop/Projects/skynet-lite/src/modules/mainwindow.cpp > CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.i
+
+CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/cuberates/Desktop/Projects/skynet-lite/src/modules/mainwindow.cpp -o CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.s
+
 CMakeFiles/skynet-lite.dir/grSim_Commands.pb.cc.o: CMakeFiles/skynet-lite.dir/flags.make
 CMakeFiles/skynet-lite.dir/grSim_Commands.pb.cc.o: grSim_Commands.pb.cc
 CMakeFiles/skynet-lite.dir/grSim_Commands.pb.cc.o: CMakeFiles/skynet-lite.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/skynet-lite.dir/grSim_Commands.pb.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/skynet-lite.dir/grSim_Commands.pb.cc.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/skynet-lite.dir/grSim_Commands.pb.cc.o -MF CMakeFiles/skynet-lite.dir/grSim_Commands.pb.cc.o.d -o CMakeFiles/skynet-lite.dir/grSim_Commands.pb.cc.o -c /Users/cuberates/Desktop/Projects/skynet-lite/build/grSim_Commands.pb.cc
 
 CMakeFiles/skynet-lite.dir/grSim_Commands.pb.cc.i: cmake_force
@@ -135,7 +169,7 @@ CMakeFiles/skynet-lite.dir/grSim_Commands.pb.cc.s: cmake_force
 CMakeFiles/skynet-lite.dir/grSim_Packet.pb.cc.o: CMakeFiles/skynet-lite.dir/flags.make
 CMakeFiles/skynet-lite.dir/grSim_Packet.pb.cc.o: grSim_Packet.pb.cc
 CMakeFiles/skynet-lite.dir/grSim_Packet.pb.cc.o: CMakeFiles/skynet-lite.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/skynet-lite.dir/grSim_Packet.pb.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/skynet-lite.dir/grSim_Packet.pb.cc.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/skynet-lite.dir/grSim_Packet.pb.cc.o -MF CMakeFiles/skynet-lite.dir/grSim_Packet.pb.cc.o.d -o CMakeFiles/skynet-lite.dir/grSim_Packet.pb.cc.o -c /Users/cuberates/Desktop/Projects/skynet-lite/build/grSim_Packet.pb.cc
 
 CMakeFiles/skynet-lite.dir/grSim_Packet.pb.cc.i: cmake_force
@@ -149,7 +183,7 @@ CMakeFiles/skynet-lite.dir/grSim_Packet.pb.cc.s: cmake_force
 CMakeFiles/skynet-lite.dir/grSim_Replacement.pb.cc.o: CMakeFiles/skynet-lite.dir/flags.make
 CMakeFiles/skynet-lite.dir/grSim_Replacement.pb.cc.o: grSim_Replacement.pb.cc
 CMakeFiles/skynet-lite.dir/grSim_Replacement.pb.cc.o: CMakeFiles/skynet-lite.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/skynet-lite.dir/grSim_Replacement.pb.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/skynet-lite.dir/grSim_Replacement.pb.cc.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/skynet-lite.dir/grSim_Replacement.pb.cc.o -MF CMakeFiles/skynet-lite.dir/grSim_Replacement.pb.cc.o.d -o CMakeFiles/skynet-lite.dir/grSim_Replacement.pb.cc.o -c /Users/cuberates/Desktop/Projects/skynet-lite/build/grSim_Replacement.pb.cc
 
 CMakeFiles/skynet-lite.dir/grSim_Replacement.pb.cc.i: cmake_force
@@ -163,7 +197,7 @@ CMakeFiles/skynet-lite.dir/grSim_Replacement.pb.cc.s: cmake_force
 CMakeFiles/skynet-lite.dir/grSim_Robotstatus.pb.cc.o: CMakeFiles/skynet-lite.dir/flags.make
 CMakeFiles/skynet-lite.dir/grSim_Robotstatus.pb.cc.o: grSim_Robotstatus.pb.cc
 CMakeFiles/skynet-lite.dir/grSim_Robotstatus.pb.cc.o: CMakeFiles/skynet-lite.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/skynet-lite.dir/grSim_Robotstatus.pb.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/skynet-lite.dir/grSim_Robotstatus.pb.cc.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/skynet-lite.dir/grSim_Robotstatus.pb.cc.o -MF CMakeFiles/skynet-lite.dir/grSim_Robotstatus.pb.cc.o.d -o CMakeFiles/skynet-lite.dir/grSim_Robotstatus.pb.cc.o -c /Users/cuberates/Desktop/Projects/skynet-lite/build/grSim_Robotstatus.pb.cc
 
 CMakeFiles/skynet-lite.dir/grSim_Robotstatus.pb.cc.i: cmake_force
@@ -176,7 +210,9 @@ CMakeFiles/skynet-lite.dir/grSim_Robotstatus.pb.cc.s: cmake_force
 
 # Object files for target skynet-lite
 skynet__lite_OBJECTS = \
+"CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.o" \
 "CMakeFiles/skynet-lite.dir/src/modules/main.cpp.o" \
+"CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.o" \
 "CMakeFiles/skynet-lite.dir/grSim_Commands.pb.cc.o" \
 "CMakeFiles/skynet-lite.dir/grSim_Packet.pb.cc.o" \
 "CMakeFiles/skynet-lite.dir/grSim_Replacement.pb.cc.o" \
@@ -185,17 +221,21 @@ skynet__lite_OBJECTS = \
 # External object files for target skynet-lite
 skynet__lite_EXTERNAL_OBJECTS =
 
+skynet-lite: CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.o
 skynet-lite: CMakeFiles/skynet-lite.dir/src/modules/main.cpp.o
+skynet-lite: CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.o
 skynet-lite: CMakeFiles/skynet-lite.dir/grSim_Commands.pb.cc.o
 skynet-lite: CMakeFiles/skynet-lite.dir/grSim_Packet.pb.cc.o
 skynet-lite: CMakeFiles/skynet-lite.dir/grSim_Replacement.pb.cc.o
 skynet-lite: CMakeFiles/skynet-lite.dir/grSim_Robotstatus.pb.cc.o
 skynet-lite: CMakeFiles/skynet-lite.dir/build.make
+skynet-lite: /opt/homebrew/opt/qt@5/lib/QtWidgets.framework/QtWidgets
 skynet-lite: /opt/homebrew/opt/qt@5/lib/QtNetwork.framework/QtNetwork
 skynet-lite: /opt/homebrew/lib/libprotobuf.dylib
+skynet-lite: /opt/homebrew/opt/qt@5/lib/QtGui.framework/QtGui
 skynet-lite: /opt/homebrew/opt/qt@5/lib/QtCore.framework/QtCore
 skynet-lite: CMakeFiles/skynet-lite.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable skynet-lite"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Linking CXX executable skynet-lite"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/skynet-lite.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -214,6 +254,7 @@ CMakeFiles/skynet-lite.dir/depend: grSim_Replacement.pb.cc
 CMakeFiles/skynet-lite.dir/depend: grSim_Replacement.pb.h
 CMakeFiles/skynet-lite.dir/depend: grSim_Robotstatus.pb.cc
 CMakeFiles/skynet-lite.dir/depend: grSim_Robotstatus.pb.h
+CMakeFiles/skynet-lite.dir/depend: skynet-lite_autogen/timestamp
 	cd /Users/cuberates/Desktop/Projects/skynet-lite/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/cuberates/Desktop/Projects/skynet-lite /Users/cuberates/Desktop/Projects/skynet-lite /Users/cuberates/Desktop/Projects/skynet-lite/build /Users/cuberates/Desktop/Projects/skynet-lite/build /Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/skynet-lite.dir/DependInfo.cmake "--color=$(COLOR)" skynet-lite
 .PHONY : CMakeFiles/skynet-lite.dir/depend
 

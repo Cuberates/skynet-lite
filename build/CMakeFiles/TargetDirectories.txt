@@ -1,3 +1,5 @@
 /Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/skynet-lite.dir
 /Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/edit_cache.dir
 /Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/rebuild_cache.dir
+/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/skynet-lite_autogen_timestamp_deps.dir
+/Users/cuberates/Desktop/Projects/skynet-lite/build/CMakeFiles/skynet-lite_autogen.dir

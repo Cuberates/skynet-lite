@@ -131,6 +131,32 @@ skynet-lite/fast:
 .PHONY : skynet-lite/fast
 
 #=============================================================================
+# Target rules for targets named skynet-lite_autogen_timestamp_deps
+
+# Build rule for target.
+skynet-lite_autogen_timestamp_deps: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 skynet-lite_autogen_timestamp_deps
+.PHONY : skynet-lite_autogen_timestamp_deps
+
+# fast build rule for target.
+skynet-lite_autogen_timestamp_deps/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/skynet-lite_autogen_timestamp_deps.dir/build.make CMakeFiles/skynet-lite_autogen_timestamp_deps.dir/build
+.PHONY : skynet-lite_autogen_timestamp_deps/fast
+
+#=============================================================================
+# Target rules for targets named skynet-lite_autogen
+
+# Build rule for target.
+skynet-lite_autogen: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 skynet-lite_autogen
+.PHONY : skynet-lite_autogen
+
+# fast build rule for target.
+skynet-lite_autogen/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/skynet-lite_autogen.dir/build.make CMakeFiles/skynet-lite_autogen.dir/build
+.PHONY : skynet-lite_autogen/fast
+
+#=============================================================================
 # Convenience rules to build test dependencies.
 
 # Build the dependencies of a test.
@@ -234,6 +260,30 @@ grSim_Robotstatus.pb.cc.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/skynet-lite.dir/build.make CMakeFiles/skynet-lite.dir/grSim_Robotstatus.pb.cc.s
 .PHONY : grSim_Robotstatus.pb.cc.s
 
+skynet-lite_autogen/mocs_compilation.o: skynet-lite_autogen/mocs_compilation.cpp.o
+.PHONY : skynet-lite_autogen/mocs_compilation.o
+
+# target to build an object file
+skynet-lite_autogen/mocs_compilation.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/skynet-lite.dir/build.make CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.o
+.PHONY : skynet-lite_autogen/mocs_compilation.cpp.o
+
+skynet-lite_autogen/mocs_compilation.i: skynet-lite_autogen/mocs_compilation.cpp.i
+.PHONY : skynet-lite_autogen/mocs_compilation.i
+
+# target to preprocess a source file
+skynet-lite_autogen/mocs_compilation.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/skynet-lite.dir/build.make CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.i
+.PHONY : skynet-lite_autogen/mocs_compilation.cpp.i
+
+skynet-lite_autogen/mocs_compilation.s: skynet-lite_autogen/mocs_compilation.cpp.s
+.PHONY : skynet-lite_autogen/mocs_compilation.s
+
+# target to generate assembly for a file
+skynet-lite_autogen/mocs_compilation.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/skynet-lite.dir/build.make CMakeFiles/skynet-lite.dir/skynet-lite_autogen/mocs_compilation.cpp.s
+.PHONY : skynet-lite_autogen/mocs_compilation.cpp.s
+
 src/modules/main.o: src/modules/main.cpp.o
 .PHONY : src/modules/main.o
 
@@ -258,6 +308,30 @@ src/modules/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/skynet-lite.dir/build.make CMakeFiles/skynet-lite.dir/src/modules/main.cpp.s
 .PHONY : src/modules/main.cpp.s
 
+src/modules/mainwindow.o: src/modules/mainwindow.cpp.o
+.PHONY : src/modules/mainwindow.o
+
+# target to build an object file
+src/modules/mainwindow.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/skynet-lite.dir/build.make CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.o
+.PHONY : src/modules/mainwindow.cpp.o
+
+src/modules/mainwindow.i: src/modules/mainwindow.cpp.i
+.PHONY : src/modules/mainwindow.i
+
+# target to preprocess a source file
+src/modules/mainwindow.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/skynet-lite.dir/build.make CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.i
+.PHONY : src/modules/mainwindow.cpp.i
+
+src/modules/mainwindow.s: src/modules/mainwindow.cpp.s
+.PHONY : src/modules/mainwindow.s
+
+# target to generate assembly for a file
+src/modules/mainwindow.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/skynet-lite.dir/build.make CMakeFiles/skynet-lite.dir/src/modules/mainwindow.cpp.s
+.PHONY : src/modules/mainwindow.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -266,6 +340,8 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
+	@echo "... skynet-lite_autogen"
+	@echo "... skynet-lite_autogen_timestamp_deps"
 	@echo "... skynet-lite"
 	@echo "... grSim_Commands.pb.o"
 	@echo "... grSim_Commands.pb.i"
@@ -279,9 +355,15 @@ help:
 	@echo "... grSim_Robotstatus.pb.o"
 	@echo "... grSim_Robotstatus.pb.i"
 	@echo "... grSim_Robotstatus.pb.s"
+	@echo "... skynet-lite_autogen/mocs_compilation.o"
+	@echo "... skynet-lite_autogen/mocs_compilation.i"
+	@echo "... skynet-lite_autogen/mocs_compilation.s"
 	@echo "... src/modules/main.o"
 	@echo "... src/modules/main.i"
 	@echo "... src/modules/main.s"
+	@echo "... src/modules/mainwindow.o"
+	@echo "... src/modules/mainwindow.i"
+	@echo "... src/modules/mainwindow.s"
 .PHONY : help
 
 
